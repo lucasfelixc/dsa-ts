@@ -1,0 +1,42 @@
+{
+  "name": "dsa-ts",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "dsa",
+    "typescript",
+    "estruturas de dados",
+    "algoritmos",
+    "data structures",
+    "algorithms"
+  ],
+  "author": "Lucas Felix",
+  "license": "ISC",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write ."
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "@vitest/ui": "^3.2.4",
+    "eslint": "^9.32.0",
+    "prettier": "^3.6.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
